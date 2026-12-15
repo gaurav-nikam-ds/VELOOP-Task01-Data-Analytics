@@ -4,6 +4,20 @@
 **Assignment:** Product Analytics, Data Readiness & Data Management Blueprint  
 **Status:** Deployed evidence workspace; production analytics are not connected or verified.
 
+## Summary
+
+**What I built:** a Data Readiness and Data Management Blueprint for VELOOP Rewards, delivered as a live reviewer website (25 sections: 18 analysis sections and 7 interactive dashboard prototypes).
+
+**Highlights**
+- Profiled the supplied workbooks for missing values and duplicate IDs
+- Defined KPIs and data quality guardrails; documented a 90-field data dictionary, ERD and pipeline design
+- Tracked 21 assignment deliverables
+- Validated the site with a Playwright suite (11/11 tests) and a WCAG 2.1 A/AA accessibility scan
+
+**Tools:** HTML/JavaScript, Next.js, Playwright, Vercel, GitHub Actions
+
+> All data is simulated, as stated in the assignment brief. No figures are presented as real VELOOP results.
+
 ## Live workspaces
 
 - **Primary Task 01 reviewer website (production deployment):** https://velop-task01-submission.vercel.app/ — 25 sections: 18 analytical specification sections and seven interactive dashboard prototype sections. All example values are clearly marked simulated; this is not a production analytics integration.
