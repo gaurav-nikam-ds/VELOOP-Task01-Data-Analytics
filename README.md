@@ -4,6 +4,19 @@
 **Assignment:** Product Analytics, Data Readiness & Data Management Blueprint  
 **Status:** Deployed evidence workspace; production analytics are not connected or verified.
 
+## Reviewer quick start
+
+| Review question | Evidence |
+|---|---|
+| What problem did I address? | Establish data readiness, KPI rules, source coverage and an analytics handoff for the rewards product. |
+| What did I actually deliver? | 25-section reviewer workspace, 21 tracked deliverables, proposed 90-field dictionary, logical ERD, and reproducible Python / SQL audit. |
+| What was measured? | Simulated user-profile data only; 1,000 clean rows and 1,008 messy rows. |
+| What should the business do next? | Resolve data-quality exceptions, confirm event definitions, obtain authorized transaction sources and secure owner approval before reporting production KPIs. |
+| How can I verify the work? | [Live reviewer workspace](https://velop-task01-submission.vercel.app/) · [Python/SQL evidence](docs/PYTHON_SQL_ANALYSIS_EVIDENCE.md) · [QA report](docs/FINAL_QA_REPORT_2026-11-02.md) |
+
+**Scope:** analytical and dashboard prototypes, not a connected production reporting system.
+
+
 ## Summary
 
 **What I built:** a Data Readiness and Data Management Blueprint for VELOOP Rewards, delivered as a live reviewer website (25 sections: 18 analysis sections and 7 interactive dashboard prototypes).
